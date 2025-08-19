@@ -8,5 +8,21 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/apadiel-dotcom/supreme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/apadiel-dotcom/supreme/issues"
+  },
+  "homepage": "https://github.com/apadiel-dotcom/supreme#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
 }
